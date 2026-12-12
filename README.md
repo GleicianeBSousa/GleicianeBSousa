@@ -1,9 +1,39 @@
-# Olá, eu sou a Gleiciane Sousa!
+# Olá! Eu sou a Gleiciane 👋
 
-* Cursando Análise e Desenvolvimento de Sistemas - Centro Universitário Celso Lisboa - 4º período;
-* Cursando Desenvolvimento FullStack - Vai Na Web;
-* Cursando Programador Web - Instituto Federal Rio Grande do Sul;
-* Buscando aperfeiçoar diariamente meu aprendizado.
+🎓 **Análise e Desenvolvimento de Sistemas** | Último período — conclusão prevista para janeiro/2027.  
+💻 Em desenvolvimento profissional na área de Tecnologia da Informação.
+
+Estou construindo minha trajetória na área de Tecnologia, aprofundando conhecimentos adquiridos durante a formação acadêmica e desenvolvendo novas habilidades por meio de estudos contínuos e projetos práticos.
+
+## 📚 Atualmente aprofundando conhecimentos em
+
+- **Lógica de Programação:** algoritmos, estruturas de dados e resolução de problemas.
+- **Engenharia de Software:** ciclo de vida do desenvolvimento, levantamento de requisitos, UML e arquitetura de sistemas.
+- **Desenvolvimento de Sistemas:** programação estruturada, orientação a objetos e desenvolvimento web.
+- **Banco de Dados:** modelagem de dados, modelo relacional, SQL, consultas e operações CRUD.
+- **Redes de Computadores:** arquitetura TCP/IP, modelo OSI, protocolos e serviços de rede.
+- **Sistemas Operacionais:** fundamentos de Linux e Windows.
+- **Infraestrutura de TI:** servidores, virtualização, computação em nuvem e armazenamento.
+- **Segurança da Informação:** criptografia, controle de acesso, vulnerabilidades e proteção de dados.
+- **Qualidade de Software:** testes, validação, documentação e controle de versão.
+- **Gestão de Projetos:** fundamentos de Scrum, Kanban e planejamento de projetos.
+- **Inglês aplicado à Tecnologia:** leitura e interpretação de documentação técnica.
+
+## 🛠️ Projetos
+
+Neste espaço compartilho projetos acadêmicos, experiências práticas, exercícios e aplicações desenvolvidas durante minha jornada de aprendizado.
+
+Cada projeto representa uma oportunidade de colocar conhecimentos em prática, desenvolver habilidades e evoluir tecnicamente.
+
+## 🎯 Objetivo profissional
+
+Fortalecer minha base técnica em Tecnologia da Informação, desenvolver competências práticas em Análise e Desenvolvimento de Sistemas e ampliar meus conhecimentos em Desenvolvimento de Software, Infraestrutura e Segurança da Informação.
+
+Acredito no aprendizado contínuo, na construção de soluções e na evolução profissional por meio da prática.
+
+---
+
+📫 **Vamos nos conectar e compartilhar conhecimento!**
 
 ##
 
